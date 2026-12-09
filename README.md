@@ -27,6 +27,6 @@ Artifacts
 Notebook: Project_8_Jennifer_Padron.ipynb
 Final Report: report.md
 Submission Information
-Commit Hash: (To be updated after final push)
+Commit Hash: c461912
 
 Tag: v1.0-submission
